@@ -1,0 +1,20 @@
+name : dsplay hello
+on :
+    push:
+        branches: [main, master]
+
+jobs: 
+    display-hello:
+        runs-on: ubuntu-latest
+
+        steps: 
+            - name: say work begins
+              run: echo "step one begins"
+
+            - name: say work has ended
+              run: echo work has ended
+
+
+        
+
+
