@@ -1,20 +1,15 @@
-name : dsplay hello
-on :
+name: welcome to class
+
+on: 
     push:
-        branches: [main, master]
+        branches: [cheka]
 
 jobs: 
-    display-hello:
+    welcome-students:
         runs-on: ubuntu-latest
-
-        steps: 
-            - name: say work begins
-              run: echo "step one begins"
-
-            - name: say work has ended
-              run: echo work has ended
-
-
-        
-
-
+        steps:
+            -  name: welcome students to class
+               run: echo "welcome to cicd class"
+            -  name: deploy to cpanel
+               run: echo "we are about to deploy to cpanel ooo"
+            
